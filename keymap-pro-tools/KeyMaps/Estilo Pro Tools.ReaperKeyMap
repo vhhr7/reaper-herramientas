@@ -11,6 +11,7 @@ SCR 4 0 RS9ac60ff35bd9dada35ad219ecec650570fc837d0 "Custom: PT mover 1 cuadro at
 SCR 4 0 RSfe8a6f3fb61d5edc3907ef5aa2e974b7e1612ead "Custom: PT mover 1 cuadro adelante.lua" "PT mover 1 cuadro adelante.lua"
 SCR 4 0 RSa76cf11754b490a1b716b401259f7d12b4db3b48 "Custom: PT mover 6 cuadros atras.lua" "PT mover 6 cuadros atras.lua"
 SCR 4 0 RSc5225ec0f578af847a9a8598c8acf930ddde0ca3 "Custom: PT mover 6 cuadros adelante.lua" "PT mover 6 cuadros adelante.lua"
+SCR 4 0 RSfe96a9ac08db4f81c2d7215f96c0f667980a834c "Custom: PT seleccionar clips arrastrando.lua" "PT seleccionar clips arrastrando.lua"
 KEY 1 82 1011 0
 KEY 1 84 1012 0
 KEY 1 66 _RS5ba462f24d8c5f5527147187889be4b741536504 0

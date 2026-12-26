@@ -8,41 +8,53 @@ INSTALACIÓN
    pregunta, elige combinarlas con las que ya existen; no las reemplaces.
 4. Presiona ? otra vez, abre el menú Key map, elige importar y selecciona
    "Estilo Pro Tools.ReaperKeyMap".
+5. Opcional, para seleccionar clips arrastrando con el botón izquierdo:
+   en la lista de acciones busca "PT seleccionar clips arrastrando" y
+   ejecútala una vez. Para apagarla, ejecútala de nuevo.
 
-ATAJOS
-R / T              Alejar / acercar el zoom horizontal
+En Mac, Ctrl es Cmd y Alt es Option.
+
+EDITAR CLIPS
 B                  Separar en la selección de tiempo o en el cursor
 A / S              Recortar inicio / final hasta el cursor
 D / G              Fade desde el inicio / hasta el final
 F                  Crossfade en la selección de tiempo
+Ctrl+D             Duplicar
+Ctrl+M / Ctrl+G    Mutear / agrupar
+, / .              Mover un cuadro atrás / adelante los clips
+                   seleccionados o, si no hay, el cursor
+M / /              Lo mismo, seis cuadros
+
+COPIAR Y PEGAR
+Ctrl+C / X / V     Copiar, cortar y pegar. Baja de pista con ; y pega:
+                   los clips quedan en la misma posición. Si seleccionas
+                   varias pistas de destino, van en orden a esas pistas
+
+MOVERSE
 Tab / Shift+Tab    Transitorio o borde de clip siguiente / anterior
 Ctrl+Tab           Activar o apagar Tab a transitorios
                    (Cmd+Option+Tab en Mac)
-, / .              Mover clips o cursor un cuadro atrás / adelante
-M / /              Lo mismo, seis cuadros
+R / T              Alejar / acercar el zoom horizontal
+Rueda              Desplazar la sesión en vertical
+Alt + rueda        Zoom horizontal
+Enter              Volver al inicio
 Enter numérico     Crear un marcador
-Ctrl+C / X / V     Copiar, cortar y pegar clips; baja de pista con ; y
-                   quedan en el mismo lugar. Con varias pistas de destino
-                   seleccionadas, van en orden a esas pistas
-Ctrl+D             Duplicar clips (Ctrl es Cmd en Mac)
-Ctrl+M / Ctrl+G    Mutear / agrupar clips
+
+PISTAS Y MEZCLA
 P / ;              Pista anterior / siguiente
 Shift+P / Shift+;  Sumar la pista de arriba / abajo a la selección
-Shift+flechas      Lo mismo; también con Ctrl+Shift+flechas
-Enter              Volver al inicio
-Ctrl+=             Mostrar u ocultar la mezcladora
+Shift+flechas      Lo mismo
 Shift+S            Solo X-OR: cancela el solo anterior
 Shift+M            Mute
 Shift+R            Armar para grabar
 Shift+I            Cambiar el monitoreo de entrada
-Rueda              Desplazar la sesión en vertical
-Alt + rueda        Zoom horizontal (Option en Mac)
+Ctrl+=             Mostrar u ocultar la mezcladora
 
-A, S, D, G y F actúan sobre los clips seleccionados.
-Los atajos con Tab y con Shift+S, M, R e I actúan sobre las pistas seleccionadas.
+Los cuadros dependen del proyecto: revísalos en File > Project Settings.
 
 PARA VOLVER ATRÁS
 Restaura los atajos de fábrica desde el menú Key map o importa tu respaldo.
 
+Probado con REAPER 7.86 en Linux; en Mac y Windows todavía no.
 Licencia MIT. Pro Tools es una marca de Avid Technology, Inc. y REAPER es de
 Cockos Incorporated. Sin relación con ninguna de las dos empresas.

@@ -8,41 +8,53 @@ INSTALL
    asks, merge them with the existing folders; do not replace them.
 4. Press ? again, open the Key map menu, choose import and select
    "Estilo Pro Tools.ReaperKeyMap".
+5. Optional, to select items by dragging with the left button: in the action
+   list, find "PT seleccionar clips arrastrando" and run it once. Run it
+   again to turn it off.
 
-SHORTCUTS
-R / T              Zoom out / in horizontally
+On Mac, Ctrl is Cmd and Alt is Option.
+
+EDIT ITEMS
 B                  Separate at the time selection or at the cursor
 A / S              Trim start / end to the cursor
 D / G              Fade from the start / to the end
 F                  Crossfade in the time selection
+Ctrl+D             Duplicate
+Ctrl+M / Ctrl+G    Mute / group
+, / .              Move the selected items one frame back / forward or,
+                   with none selected, the cursor
+M / /              Same, six frames
+
+COPY AND PASTE
+Ctrl+C / X / V     Copy, cut and paste. Move down a track with ; and paste:
+                   items land at the same position. With several destination
+                   tracks selected, they fill them in order
+
+MOVE AROUND
 Tab / Shift+Tab    Next / previous transient or item edge
 Ctrl+Tab           Turn Tab to Transients on or off
                    (Cmd+Option+Tab on Mac)
-, / .              Move items or cursor one frame back / forward
-M / /              Same, six frames
+R / T              Zoom out / in horizontally
+Wheel              Scroll the session vertically
+Alt + wheel        Horizontal zoom
+Enter              Go to start
 Numpad Enter       Add a marker
-Ctrl+C / X / V     Copy, cut and paste items; move down a track with ;
-                   and they land at the same position. With several
-                   destination tracks selected, they fill them in order
-Ctrl+D             Duplicate items (Ctrl is Cmd on Mac)
-Ctrl+M / Ctrl+G    Mute / group items
+
+TRACKS AND MIX
 P / ;              Previous / next track
 Shift+P / Shift+;  Add the track above / below to the selection
-Shift+arrows       Same; Ctrl+Shift+arrows also works
-Enter              Go to start
-Ctrl+=             Show or hide the mixer
+Shift+arrows       Same
 Shift+S            X-OR solo: cancels the previous solo
 Shift+M            Mute
 Shift+R            Record arm
 Shift+I            Cycle input monitoring
-Wheel              Scroll the session vertically
-Alt + wheel        Horizontal zoom (Option on Mac)
+Ctrl+=             Show or hide the mixer
 
-A, S, D, G and F act on the selected items.
-Tab and Shift+S, M, R and I act on the selected tracks.
+Frames follow the project: check them in File > Project Settings.
 
 TO UNDO
 Restore the factory shortcuts from the Key map menu or import your backup.
 
+Tested with REAPER 7.86 on Linux; not on Mac or Windows yet.
 MIT license. Pro Tools is a trademark of Avid Technology, Inc. and REAPER
 belongs to Cockos Incorporated. Not affiliated with either company.
