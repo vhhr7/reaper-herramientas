@@ -1,0 +1,19 @@
+PLANTILLA ESTÉREO 1.0
+Plantilla de REAPER para postproducción audiovisual en estéreo
+https://datawava.com/herramientas/template-reaper-estereo/
+
+INSTALACIÓN
+1. En REAPER abre Options > Show REAPER resource path.
+2. Copia ahí la carpeta ProjectTemplates de este ZIP. Si ya existe,
+   combínalas; no la reemplaces.
+3. Crea el proyecto desde File > Project templates > Plantilla Estereo.
+4. Guárdalo con otro nombre y elige los cuadros por segundo de tu video
+   en Project Settings.
+
+La guía de pistas y entregas está en las notas del proyecto.
+
+Hecha con REAPER 7.86 y probada en Linux. No trae plugins.
+La organización de pistas parte de la plantilla estéreo de postproducción
+que incluye Pro Tools. Pro Tools es una marca de Avid Technology, Inc. y
+REAPER es de Cockos Incorporated. Este proyecto no tiene relación con
+ninguna de las dos empresas.

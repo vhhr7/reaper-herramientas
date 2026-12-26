@@ -1,0 +1,59 @@
+PLANTILLA ESTÉREO 1.0
+Plantilla de REAPER para postproducción audiovisual en estéreo
+https://datawava.com/herramientas/template-reaper-estereo/
+
+ANTES DE EMPEZAR
+Elige los cuadros por segundo de tu video en Project Settings.
+No trae plugins: pon los tuyos donde los necesites.
+
+NOMBRES
+s  submezcla: sDX diálogos, sNarration narración, sMX música, sFX efectos
+x  retorno de reverb o delay
+v  VCA: mueve los faders de su familia sin cambiar el ruteo
+
+RUTEO
+Cada pista va a su submezcla, y las submezclas van a Mix Bus.
+sSFX, sAmbience y sFoley pasan por sFX.
+Los envíos a reverb y delay vienen en silencio. Pon el plugin en el
+retorno antes de subirlos.
+Para añadir pistas, duplica una: conserva sus envíos y su VCA.
+
+ENTREGAS
+Print: arma estas pistas y graba la mezcla en tiempo real.
+Commit: selecciónalas y usa File > Render, Selected tracks (stems).
+M&E sale de sMX y sFX antes del fader: conserva el nivel aunque bajes
+la música bajo el diálogo con el fader de la submezcla.
+2pip llega a Mix, DX, MX y FX, pero no a M&E.
+Print Monitor viene muteada y con el fader abajo. Para escuchar lo
+grabado, mutea antes Mix Bus.
+
+----------------------------------------------------------------
+
+STEREO TEMPLATE 1.0
+Stereo post-production template for REAPER
+https://datawava.com/en/tools/reaper-stereo-template/
+
+BEFORE YOU START
+Set your video frame rate in Project Settings.
+No plug-ins included: add your own where you need them.
+
+NAMES
+s  submix: sDX dialog, sNarration narration, sMX music, sFX effects
+x  reverb or delay return
+v  VCA: moves its family's faders without changing the routing
+
+ROUTING
+Each track feeds its submix, and the submixes feed Mix Bus.
+sSFX, sAmbience and sFoley go through sFX.
+Reverb and delay sends start silent. Add the plug-in to the return
+before raising them.
+To add tracks, duplicate one: it keeps its sends and its VCA.
+
+DELIVERABLES
+Print: arm these tracks and record the mix in real time.
+Commit: select them and use File > Render, Selected tracks (stems).
+M&E is taken from sMX and sFX before the fader: it keeps its level even
+if you dip the music under dialog with the submix fader.
+2pip reaches Mix, DX, MX and FX, but not M&E.
+Print Monitor starts muted with its fader down. To hear what you
+recorded, mute Mix Bus first.
