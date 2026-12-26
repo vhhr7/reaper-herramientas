@@ -8,7 +8,7 @@ No necesita SWS ni ReaPack.
 1. Exporta tus atajos actuales: en REAPER presiona `?` y usa el menú **Key map**.
 2. En REAPER, abre **Options > Show REAPER resource path**.
 3. Copia el contenido de `KeyMaps` y de `Scripts` en las carpetas del mismo nombre.
-   El script va directamente en `Scripts`, sin subcarpeta: la tecla `B` depende de él.
+   Los scripts van directamente en `Scripts`, sin subcarpeta: `B` y `Shift+R` dependen de ellos.
 4. Vuelve a la lista de acciones (`?`), menú **Key map**, elige importar y
    selecciona `Estilo Pro Tools.ReaperKeyMap`.
 
@@ -22,6 +22,9 @@ No necesita SWS ni ReaPack.
 | `D` / `G` | Fade desde el inicio hasta el cursor / desde el cursor hasta el final |
 | `F` | Crossfade en la selección de tiempo |
 | `Tab` / `Shift+Tab` | Transitorio siguiente / anterior |
+| `Shift+S` / `Shift+M` | Solo / mute de las pistas seleccionadas |
+| `Shift+R` | Armar las pistas seleccionadas para grabar |
+| `Shift+I` | Cambiar el monitoreo de entrada de las pistas seleccionadas |
 | Rueda o dos dedos | Desplazar la sesión en vertical |
 | `Alt` + rueda o dos dedos | Zoom horizontal |
 
@@ -30,13 +33,17 @@ En Mac, `Alt` es la tecla Option.
 ## Diferencias con Pro Tools
 
 - `A`, `S`, `D`, `G`, `F` y `Tab` actúan sobre los clips seleccionados.
+- `Shift+S`, `Shift+M`, `Shift+R` y `Shift+I` actúan sobre las pistas seleccionadas.
+- `Shift+I` recorre los modos de monitoreo de REAPER, incluido el automático;
+  no es un simple encendido y apagado.
 - Para `F`, la selección de tiempo debe cubrir la unión de los dos clips, y ambos
   necesitan audio de sobra a cada lado.
 - Solo cambia los atajos: no añade Smart Tool, Playlists ni los modos
   Shuffle, Slip, Spot y Grid.
 - Reemplaza las teclas de fábrica de repetición (`R`), cambiar de toma (`T`),
   dividir (`S`), división dinámica (`D`), agrupar (`G`) y barras de herramientas
-  (`F`). Esas funciones siguen en la lista de acciones.
+  (`F`). También las de dividir en la selección (`Shift+S`), insertar o editar
+  marcador (`Shift+M`) y crear región (`Shift+R`). Esas funciones siguen en la lista de acciones.
 
 ## Desinstalación
 

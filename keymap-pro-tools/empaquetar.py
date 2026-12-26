@@ -2,13 +2,14 @@
 import zipfile
 from pathlib import Path
 
-VERSION = "1.0"
+VERSION = "1.1"
 AQUI = Path(__file__).resolve().parent
 salida = AQUI / "dist" / f"Atajos-REAPER-estilo-Pro-Tools-{VERSION}.zip"
 salida.parent.mkdir(exist_ok=True)
 archivos = {
     "KeyMaps/Estilo Pro Tools.ReaperKeyMap": AQUI / "KeyMaps/Estilo Pro Tools.ReaperKeyMap",
     "Scripts/PT separar clip.lua": AQUI / "Scripts/PT separar clip.lua",
+    "Scripts/PT armar pistas.lua": AQUI / "Scripts/PT armar pistas.lua",
     "LEEME.txt": AQUI / "LEEME.txt",
     "README.txt": AQUI / "README.txt",
     "LICENSE.txt": AQUI.parent / "LICENSE",

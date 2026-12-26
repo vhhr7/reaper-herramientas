@@ -1,4 +1,4 @@
-PRO TOOLS-STYLE SHORTCUTS FOR REAPER 1.0
+PRO TOOLS-STYLE SHORTCUTS FOR REAPER 1.1
 https://datawava.com/en/tools/reaper-shortcuts/
 
 INSTALL
@@ -16,10 +16,14 @@ A / S              Trim start / end to the cursor
 D / G              Fade from the start / to the end
 F                  Crossfade in the time selection
 Tab / Shift+Tab    Next / previous transient
+Shift+S / Shift+M  Solo / mute
+Shift+R            Record arm
+Shift+I            Cycle input monitoring
 Wheel              Scroll the session vertically
 Alt + wheel        Horizontal zoom (Option on Mac)
 
 A, S, D, G, F and Tab act on the selected items.
+Shift+S, M, R and I act on the selected tracks.
 
 TO UNDO
 Restore the factory shortcuts from the Key map menu or import your backup.

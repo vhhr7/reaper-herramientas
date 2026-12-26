@@ -1,4 +1,4 @@
-ATAJOS PARA REAPER AL ESTILO DE PRO TOOLS 1.0
+ATAJOS PARA REAPER AL ESTILO DE PRO TOOLS 1.1
 https://datawava.com/herramientas/atajos-reaper/
 
 INSTALACIÓN
@@ -16,10 +16,14 @@ A / S              Recortar inicio / final hasta el cursor
 D / G              Fade desde el inicio / hasta el final
 F                  Crossfade en la selección de tiempo
 Tab / Shift+Tab    Transitorio siguiente / anterior
+Shift+S / Shift+M  Solo / mute
+Shift+R            Armar para grabar
+Shift+I            Cambiar el monitoreo de entrada
 Rueda              Desplazar la sesión en vertical
 Alt + rueda        Zoom horizontal (Option en Mac)
 
 A, S, D, G, F y Tab actúan sobre los clips seleccionados.
+Los atajos con Shift+S, M, R e I actúan sobre las pistas seleccionadas.
 
 PARA VOLVER ATRÁS
 Restaura los atajos de fábrica desde el menú Key map o importa tu respaldo.
