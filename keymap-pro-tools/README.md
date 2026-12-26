@@ -8,7 +8,7 @@ No necesita SWS ni ReaPack.
 1. Exporta tus atajos actuales: en REAPER presiona `?` y usa el menú **Key map**.
 2. En REAPER, abre **Options > Show REAPER resource path**.
 3. Copia el contenido de `KeyMaps` y de `Scripts` en las carpetas del mismo nombre.
-   Los scripts van directamente en `Scripts`, sin subcarpeta: `B`, `Shift+S`, `Shift+R` y copiar, cortar y pegar dependen de ellos.
+   Los scripts van directamente en `Scripts`, sin subcarpeta: `B`, `Shift+S`, `Shift+R`, `Tab` y copiar, cortar y pegar dependen de ellos.
 4. Vuelve a la lista de acciones (`?`), menú **Key map**, elige importar y
    selecciona `Estilo Pro Tools.ReaperKeyMap`.
 
@@ -21,7 +21,8 @@ No necesita SWS ni ReaPack.
 | `A` / `S` | Recortar el inicio / final del clip hasta el cursor |
 | `D` / `G` | Fade desde el inicio hasta el cursor / desde el cursor hasta el final |
 | `F` | Crossfade en la selección de tiempo |
-| `Tab` / `Shift+Tab` | Transitorio siguiente / anterior |
+| `Tab` / `Shift+Tab` | Transitorio o borde de clip siguiente / anterior, en las pistas seleccionadas |
+| `Ctrl+Tab` (en Mac, `Cmd+Option+Tab`) | Activar o apagar «Tab a transitorios»; apagado, `Tab` para solo en los bordes de clip |
 | `Ctrl+C` / `Ctrl+X` / `Ctrl+V` | Copiar, cortar y pegar clips: con `;` o `P` se pegan en otra pista, en el mismo lugar |
 | `Ctrl+D` | Duplicar los clips |
 | `Ctrl+M` | Mutear los clips |
@@ -42,7 +43,7 @@ En Mac, `Alt` es Option y `Ctrl` es Cmd.
 
 ## Diferencias con Pro Tools
 
-- `A`, `S`, `D`, `G`, `F` y `Tab` actúan sobre los clips seleccionados.
+- `A`, `S`, `D`, `G` y `F` actúan sobre los clips seleccionados.
 - `Shift+S`, `Shift+M`, `Shift+R` y `Shift+I` actúan sobre las pistas seleccionadas.
 - `Shift+S` trabaja en modo X-OR. Para acumular solos, asigna `Shift+S` a la acción
   `Track: Solo/unsolo tracks`. Los clics en el botón de solo siguen acumulando;

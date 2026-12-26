@@ -15,7 +15,9 @@ B                  Separar en la selección de tiempo o en el cursor
 A / S              Recortar inicio / final hasta el cursor
 D / G              Fade desde el inicio / hasta el final
 F                  Crossfade en la selección de tiempo
-Tab / Shift+Tab    Transitorio siguiente / anterior
+Tab / Shift+Tab    Transitorio o borde de clip siguiente / anterior
+Ctrl+Tab           Activar o apagar Tab a transitorios
+                   (Cmd+Option+Tab en Mac)
 Ctrl+C / X / V     Copiar, cortar y pegar clips; baja de pista con ; y
                    quedan en el mismo lugar
 Ctrl+D             Duplicar clips (Ctrl es Cmd en Mac)
@@ -32,8 +34,8 @@ Shift+I            Cambiar el monitoreo de entrada
 Rueda              Desplazar la sesión en vertical
 Alt + rueda        Zoom horizontal (Option en Mac)
 
-A, S, D, G, F y Tab actúan sobre los clips seleccionados.
-Los atajos con Shift+S, M, R e I actúan sobre las pistas seleccionadas.
+A, S, D, G y F actúan sobre los clips seleccionados.
+Los atajos con Tab y con Shift+S, M, R e I actúan sobre las pistas seleccionadas.
 
 PARA VOLVER ATRÁS
 Restaura los atajos de fábrica desde el menú Key map o importa tu respaldo.

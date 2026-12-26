@@ -15,7 +15,9 @@ B                  Separate at the time selection or at the cursor
 A / S              Trim start / end to the cursor
 D / G              Fade from the start / to the end
 F                  Crossfade in the time selection
-Tab / Shift+Tab    Next / previous transient
+Tab / Shift+Tab    Next / previous transient or item edge
+Ctrl+Tab           Turn Tab to Transients on or off
+                   (Cmd+Option+Tab on Mac)
 Ctrl+C / X / V     Copy, cut and paste items; move down a track with ;
                    and they land at the same position
 Ctrl+D             Duplicate items (Ctrl is Cmd on Mac)
@@ -32,8 +34,8 @@ Shift+I            Cycle input monitoring
 Wheel              Scroll the session vertically
 Alt + wheel        Horizontal zoom (Option on Mac)
 
-A, S, D, G, F and Tab act on the selected items.
-Shift+S, M, R and I act on the selected tracks.
+A, S, D, G and F act on the selected items.
+Tab and Shift+S, M, R and I act on the selected tracks.
 
 TO UNDO
 Restore the factory shortcuts from the Key map menu or import your backup.
