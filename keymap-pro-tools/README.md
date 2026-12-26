@@ -53,6 +53,9 @@ En Mac, `Alt` es Option y `Ctrl` es Cmd.
   con `Ctrl+Alt` + clic, REAPER también cancela los demás.
 - Al copiar o cortar clips, el cursor va al inicio del primero y se selecciona su
   pista. Si haces clic en otro punto antes de pegar, se pegan ahí.
+- Al pegar clips de varias pistas: si seleccionas al menos tantas pistas de destino
+  como pistas de origen, van en orden a esas pistas, sin dejar huecos. Si no,
+  conservan la separación original.
 - Los cuadros dependen de los cuadros por segundo del proyecto (Project Settings).
   REAPER usa 30 si no los cambias.
 - `Shift+I` recorre los modos de monitoreo de REAPER, incluido el automático;

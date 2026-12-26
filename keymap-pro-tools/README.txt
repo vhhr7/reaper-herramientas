@@ -22,7 +22,8 @@ Ctrl+Tab           Turn Tab to Transients on or off
 M / /              Same, six frames
 Numpad Enter       Add a marker
 Ctrl+C / X / V     Copy, cut and paste items; move down a track with ;
-                   and they land at the same position
+                   and they land at the same position. With several
+                   destination tracks selected, they fill them in order
 Ctrl+D             Duplicate items (Ctrl is Cmd on Mac)
 Ctrl+M / Ctrl+G    Mute / group items
 P / ;              Previous / next track

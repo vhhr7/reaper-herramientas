@@ -22,7 +22,8 @@ Ctrl+Tab           Activar o apagar Tab a transitorios
 M / /              Lo mismo, seis cuadros
 Enter numérico     Crear un marcador
 Ctrl+C / X / V     Copiar, cortar y pegar clips; baja de pista con ; y
-                   quedan en el mismo lugar
+                   quedan en el mismo lugar. Con varias pistas de destino
+                   seleccionadas, van en orden a esas pistas
 Ctrl+D             Duplicar clips (Ctrl es Cmd en Mac)
 Ctrl+M / Ctrl+G    Mutear / agrupar clips
 P / ;              Pista anterior / siguiente
