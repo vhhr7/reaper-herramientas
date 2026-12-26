@@ -8,7 +8,7 @@ No necesita SWS ni ReaPack.
 1. Exporta tus atajos actuales: en REAPER presiona `?` y usa el menú **Key map**.
 2. En REAPER, abre **Options > Show REAPER resource path**.
 3. Copia el contenido de `KeyMaps` y de `Scripts` en las carpetas del mismo nombre.
-   Los scripts van directamente en `Scripts`, sin subcarpeta: `B`, `Shift+S`, `Shift+R`, `Tab` y copiar, cortar y pegar dependen de ellos.
+   Los scripts van directamente en `Scripts`, sin subcarpeta: `B`, `Shift+S`, `Shift+R`, `Tab`, mover por cuadros y copiar, cortar y pegar dependen de ellos.
 4. Vuelve a la lista de acciones (`?`), menú **Key map**, elige importar y
    selecciona `Estilo Pro Tools.ReaperKeyMap`.
 
@@ -23,6 +23,9 @@ No necesita SWS ni ReaPack.
 | `F` | Crossfade en la selección de tiempo |
 | `Tab` / `Shift+Tab` | Transitorio o borde de clip siguiente / anterior, en las pistas seleccionadas |
 | `Ctrl+Tab` (en Mac, `Cmd+Option+Tab`) | Activar o apagar «Tab a transitorios»; apagado, `Tab` para solo en los bordes de clip |
+| `,` / `.` | Mover un cuadro atrás / adelante los clips seleccionados o, si no hay, el cursor |
+| `M` / `/` | Lo mismo, seis cuadros |
+| `Enter` numérico | Crear un marcador |
 | `Ctrl+C` / `Ctrl+X` / `Ctrl+V` | Copiar, cortar y pegar clips: con `;` o `P` se pegan en otra pista, en el mismo lugar |
 | `Ctrl+D` | Duplicar los clips |
 | `Ctrl+M` | Mutear los clips |
@@ -50,6 +53,8 @@ En Mac, `Alt` es Option y `Ctrl` es Cmd.
   con `Ctrl+Alt` + clic, REAPER también cancela los demás.
 - Al copiar o cortar clips, el cursor va al inicio del primero y se selecciona su
   pista. Si haces clic en otro punto antes de pegar, se pegan ahí.
+- Los cuadros dependen de los cuadros por segundo del proyecto (Project Settings).
+  REAPER usa 30 si no los cambias.
 - `Shift+I` recorre los modos de monitoreo de REAPER, incluido el automático;
   no es un simple encendido y apagado.
 - Para `F`, la selección de tiempo debe cubrir la unión de los dos clips, y ambos

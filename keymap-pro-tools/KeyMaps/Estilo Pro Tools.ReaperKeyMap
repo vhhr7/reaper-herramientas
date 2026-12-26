@@ -7,6 +7,10 @@ SCR 4 0 RS4fdc75b15c32c98cd44c54da127bd3927d0b371f "Custom: PT pegar clips.lua" 
 SCR 4 0 RS763eb16c7e769824f0454882b7f540c14daaad0c "Custom: PT tab siguiente.lua" "PT tab siguiente.lua"
 SCR 4 0 RS4e74a4918eec8adffa05acea5a5f65062f3b68f1 "Custom: PT tab anterior.lua" "PT tab anterior.lua"
 SCR 4 0 RSe601f8f7c875111326bce2bcd1021e18b7178d05 "Custom: PT tab a transitorios.lua" "PT tab a transitorios.lua"
+SCR 4 0 RS9ac60ff35bd9dada35ad219ecec650570fc837d0 "Custom: PT mover 1 cuadro atras.lua" "PT mover 1 cuadro atras.lua"
+SCR 4 0 RSfe8a6f3fb61d5edc3907ef5aa2e974b7e1612ead "Custom: PT mover 1 cuadro adelante.lua" "PT mover 1 cuadro adelante.lua"
+SCR 4 0 RSa76cf11754b490a1b716b401259f7d12b4db3b48 "Custom: PT mover 6 cuadros atras.lua" "PT mover 6 cuadros atras.lua"
+SCR 4 0 RSc5225ec0f578af847a9a8598c8acf930ddde0ca3 "Custom: PT mover 6 cuadros adelante.lua" "PT mover 6 cuadros adelante.lua"
 KEY 1 82 1011 0
 KEY 1 84 1012 0
 KEY 1 66 _RS5ba462f24d8c5f5527147187889be4b741536504 0
@@ -42,3 +46,8 @@ KEY 1 9 _RS763eb16c7e769824f0454882b7f540c14daaad0c 0
 KEY 5 9 _RS4e74a4918eec8adffa05acea5a5f65062f3b68f1 0
 KEY 9 9 _RSe601f8f7c875111326bce2bcd1021e18b7178d05 0
 KEY 25 9 _RSe601f8f7c875111326bce2bcd1021e18b7178d05 0
+KEY 1 188 _RS9ac60ff35bd9dada35ad219ecec650570fc837d0 0
+KEY 1 190 _RSfe8a6f3fb61d5edc3907ef5aa2e974b7e1612ead 0
+KEY 1 77 _RSa76cf11754b490a1b716b401259f7d12b4db3b48 0
+KEY 1 191 _RSc5225ec0f578af847a9a8598c8acf930ddde0ca3 0
+KEY 1 32781 40157 0

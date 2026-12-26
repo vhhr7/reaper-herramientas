@@ -18,6 +18,9 @@ F                  Crossfade in the time selection
 Tab / Shift+Tab    Next / previous transient or item edge
 Ctrl+Tab           Turn Tab to Transients on or off
                    (Cmd+Option+Tab on Mac)
+, / .              Move items or cursor one frame back / forward
+M / /              Same, six frames
+Numpad Enter       Add a marker
 Ctrl+C / X / V     Copy, cut and paste items; move down a track with ;
                    and they land at the same position
 Ctrl+D             Duplicate items (Ctrl is Cmd on Mac)

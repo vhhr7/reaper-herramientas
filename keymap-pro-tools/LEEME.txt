@@ -18,6 +18,9 @@ F                  Crossfade en la selección de tiempo
 Tab / Shift+Tab    Transitorio o borde de clip siguiente / anterior
 Ctrl+Tab           Activar o apagar Tab a transitorios
                    (Cmd+Option+Tab en Mac)
+, / .              Mover clips o cursor un cuadro atrás / adelante
+M / /              Lo mismo, seis cuadros
+Enter numérico     Crear un marcador
 Ctrl+C / X / V     Copiar, cortar y pegar clips; baja de pista con ; y
                    quedan en el mismo lugar
 Ctrl+D             Duplicar clips (Ctrl es Cmd en Mac)
