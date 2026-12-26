@@ -1,0 +1,28 @@
+PRO TOOLS-STYLE SHORTCUTS FOR REAPER 1.0
+https://datawava.com/en/tools/reaper-shortcuts/
+
+INSTALL
+1. In REAPER, press ? and export your current shortcuts from the Key map menu.
+2. Open Options > Show REAPER resource path.
+3. Copy the KeyMaps and Scripts folders from this ZIP there. If your system
+   asks, merge them with the existing folders; do not replace them.
+4. Press ? again, open the Key map menu, choose import and select
+   "Estilo Pro Tools.ReaperKeyMap".
+
+SHORTCUTS
+R / T              Zoom out / in horizontally
+B                  Separate at the time selection or at the cursor
+A / S              Trim start / end to the cursor
+D / G              Fade from the start / to the end
+F                  Crossfade in the time selection
+Tab / Shift+Tab    Next / previous transient
+Wheel              Scroll the session vertically
+Alt + wheel        Horizontal zoom (Option on Mac)
+
+A, S, D, G, F and Tab act on the selected items.
+
+TO UNDO
+Restore the factory shortcuts from the Key map menu or import your backup.
+
+MIT license. Pro Tools is a trademark of Avid Technology, Inc. and REAPER
+belongs to Cockos Incorporated. Not affiliated with either company.
