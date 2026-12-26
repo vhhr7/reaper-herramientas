@@ -8,7 +8,7 @@ No necesita SWS ni ReaPack.
 1. Exporta tus atajos actuales: en REAPER presiona `?` y usa el menú **Key map**.
 2. En REAPER, abre **Options > Show REAPER resource path**.
 3. Copia el contenido de `KeyMaps` y de `Scripts` en las carpetas del mismo nombre.
-   Los scripts van directamente en `Scripts`, sin subcarpeta: `B`, `Shift+S` y `Shift+R` dependen de ellos.
+   Los scripts van directamente en `Scripts`, sin subcarpeta: `B`, `Shift+S`, `Shift+R` y copiar, cortar y pegar dependen de ellos.
 4. Vuelve a la lista de acciones (`?`), menú **Key map**, elige importar y
    selecciona `Estilo Pro Tools.ReaperKeyMap`.
 
@@ -22,6 +22,7 @@ No necesita SWS ni ReaPack.
 | `D` / `G` | Fade desde el inicio hasta el cursor / desde el cursor hasta el final |
 | `F` | Crossfade en la selección de tiempo |
 | `Tab` / `Shift+Tab` | Transitorio siguiente / anterior |
+| `Ctrl+C` / `Ctrl+X` / `Ctrl+V` | Copiar, cortar y pegar clips: con `;` o `P` se pegan en otra pista, en el mismo lugar |
 | `Ctrl+D` | Duplicar los clips |
 | `Ctrl+M` | Mutear los clips |
 | `Ctrl+G` | Agrupar los clips |
@@ -46,6 +47,8 @@ En Mac, `Alt` es Option y `Ctrl` es Cmd.
 - `Shift+S` trabaja en modo X-OR. Para acumular solos, asigna `Shift+S` a la acción
   `Track: Solo/unsolo tracks`. Los clics en el botón de solo siguen acumulando;
   con `Ctrl+Alt` + clic, REAPER también cancela los demás.
+- Al copiar o cortar clips, el cursor va al inicio del primero y se selecciona su
+  pista. Si haces clic en otro punto antes de pegar, se pegan ahí.
 - `Shift+I` recorre los modos de monitoreo de REAPER, incluido el automático;
   no es un simple encendido y apagado.
 - Para `F`, la selección de tiempo debe cubrir la unión de los dos clips, y ambos

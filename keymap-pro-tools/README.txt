@@ -16,6 +16,8 @@ A / S              Trim start / end to the cursor
 D / G              Fade from the start / to the end
 F                  Crossfade in the time selection
 Tab / Shift+Tab    Next / previous transient
+Ctrl+C / X / V     Copy, cut and paste items; move down a track with ;
+                   and they land at the same position
 Ctrl+D             Duplicate items (Ctrl is Cmd on Mac)
 Ctrl+M / Ctrl+G    Mute / group items
 P / ;              Previous / next track

@@ -1,6 +1,9 @@
 SCR 4 0 RS5ba462f24d8c5f5527147187889be4b741536504 "Custom: PT separar clip.lua" "PT separar clip.lua"
 SCR 4 0 RS8286ee0b4b9c55059216f5fb95b102141ba0ac7e "Custom: PT armar pistas.lua" "PT armar pistas.lua"
 SCR 4 0 RS811433491e05d6f11d2e9f2123b3ca37e498866d "Custom: PT solo XOR.lua" "PT solo XOR.lua"
+SCR 4 0 RSe4e7b378565b4eb01a88a4d2cb862dcb253caf35 "Custom: PT copiar clips.lua" "PT copiar clips.lua"
+SCR 4 0 RS46b0d80b402ec3e49e6dccee105b02d0e4297a95 "Custom: PT cortar clips.lua" "PT cortar clips.lua"
+SCR 4 0 RS4fdc75b15c32c98cd44c54da127bd3927d0b371f "Custom: PT pegar clips.lua" "PT pegar clips.lua"
 KEY 1 82 1011 0
 KEY 1 84 1012 0
 KEY 1 66 _RS5ba462f24d8c5f5527147187889be4b741536504 0
@@ -31,3 +34,6 @@ KEY 5 32806 40288 0
 KEY 5 32808 40287 0
 KEY 13 32806 40288 0
 KEY 13 32808 40287 0
+KEY 9 67 _RSe4e7b378565b4eb01a88a4d2cb862dcb253caf35 0
+KEY 9 88 _RS46b0d80b402ec3e49e6dccee105b02d0e4297a95 0
+KEY 9 86 _RS4fdc75b15c32c98cd44c54da127bd3927d0b371f 0
