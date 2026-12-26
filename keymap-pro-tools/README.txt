@@ -16,7 +16,13 @@ A / S              Trim start / end to the cursor
 D / G              Fade from the start / to the end
 F                  Crossfade in the time selection
 Tab / Shift+Tab    Next / previous transient
-Shift+S / Shift+M  Solo / mute
+Ctrl+D             Duplicate items (Ctrl is Cmd on Mac)
+Ctrl+M / Ctrl+G    Mute / group items
+P / ;              Previous / next track
+Enter              Go to start
+Ctrl+=             Show or hide the mixer
+Shift+S            X-OR solo: cancels the previous solo
+Shift+M            Mute
 Shift+R            Record arm
 Shift+I            Cycle input monitoring
 Wheel              Scroll the session vertically

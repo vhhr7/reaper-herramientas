@@ -16,7 +16,13 @@ A / S              Recortar inicio / final hasta el cursor
 D / G              Fade desde el inicio / hasta el final
 F                  Crossfade en la selección de tiempo
 Tab / Shift+Tab    Transitorio siguiente / anterior
-Shift+S / Shift+M  Solo / mute
+Ctrl+D             Duplicar clips (Ctrl es Cmd en Mac)
+Ctrl+M / Ctrl+G    Mutear / agrupar clips
+P / ;              Pista anterior / siguiente
+Enter              Volver al inicio
+Ctrl+=             Mostrar u ocultar la mezcladora
+Shift+S            Solo X-OR: cancela el solo anterior
+Shift+M            Mute
 Shift+R            Armar para grabar
 Shift+I            Cambiar el monitoreo de entrada
 Rueda              Desplazar la sesión en vertical

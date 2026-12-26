@@ -10,6 +10,7 @@ archivos = {
     "KeyMaps/Estilo Pro Tools.ReaperKeyMap": AQUI / "KeyMaps/Estilo Pro Tools.ReaperKeyMap",
     "Scripts/PT separar clip.lua": AQUI / "Scripts/PT separar clip.lua",
     "Scripts/PT armar pistas.lua": AQUI / "Scripts/PT armar pistas.lua",
+    "Scripts/PT solo XOR.lua": AQUI / "Scripts/PT solo XOR.lua",
     "LEEME.txt": AQUI / "LEEME.txt",
     "README.txt": AQUI / "README.txt",
     "LICENSE.txt": AQUI.parent / "LICENSE",

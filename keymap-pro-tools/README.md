@@ -8,7 +8,7 @@ No necesita SWS ni ReaPack.
 1. Exporta tus atajos actuales: en REAPER presiona `?` y usa el menú **Key map**.
 2. En REAPER, abre **Options > Show REAPER resource path**.
 3. Copia el contenido de `KeyMaps` y de `Scripts` en las carpetas del mismo nombre.
-   Los scripts van directamente en `Scripts`, sin subcarpeta: `B` y `Shift+R` dependen de ellos.
+   Los scripts van directamente en `Scripts`, sin subcarpeta: `B`, `Shift+S` y `Shift+R` dependen de ellos.
 4. Vuelve a la lista de acciones (`?`), menú **Key map**, elige importar y
    selecciona `Estilo Pro Tools.ReaperKeyMap`.
 
@@ -22,18 +22,28 @@ No necesita SWS ni ReaPack.
 | `D` / `G` | Fade desde el inicio hasta el cursor / desde el cursor hasta el final |
 | `F` | Crossfade en la selección de tiempo |
 | `Tab` / `Shift+Tab` | Transitorio siguiente / anterior |
-| `Shift+S` / `Shift+M` | Solo / mute de las pistas seleccionadas |
+| `Ctrl+D` | Duplicar los clips |
+| `Ctrl+M` | Mutear los clips |
+| `Ctrl+G` | Agrupar los clips |
+| `P` / `;` | Pista anterior / siguiente |
+| `Enter` | Volver al inicio |
+| `Ctrl+=` | Mostrar u ocultar la mezcladora |
+| `Shift+S` | Solo X-OR de las pistas seleccionadas: cancela el solo anterior |
+| `Shift+M` | Mute de las pistas seleccionadas |
 | `Shift+R` | Armar las pistas seleccionadas para grabar |
 | `Shift+I` | Cambiar el monitoreo de entrada de las pistas seleccionadas |
 | Rueda o dos dedos | Desplazar la sesión en vertical |
 | `Alt` + rueda o dos dedos | Zoom horizontal |
 
-En Mac, `Alt` es la tecla Option.
+En Mac, `Alt` es Option y `Ctrl` es Cmd.
 
 ## Diferencias con Pro Tools
 
 - `A`, `S`, `D`, `G`, `F` y `Tab` actúan sobre los clips seleccionados.
 - `Shift+S`, `Shift+M`, `Shift+R` y `Shift+I` actúan sobre las pistas seleccionadas.
+- `Shift+S` trabaja en modo X-OR. Para acumular solos, asigna `Shift+S` a la acción
+  `Track: Solo/unsolo tracks`. Los clics en el botón de solo siguen acumulando;
+  con `Ctrl+Alt` + clic, REAPER también cancela los demás.
 - `Shift+I` recorre los modos de monitoreo de REAPER, incluido el automático;
   no es un simple encendido y apagado.
 - Para `F`, la selección de tiempo debe cubrir la unión de los dos clips, y ambos
@@ -43,7 +53,9 @@ En Mac, `Alt` es la tecla Option.
 - Reemplaza las teclas de fábrica de repetición (`R`), cambiar de toma (`T`),
   dividir (`S`), división dinámica (`D`), agrupar (`G`) y barras de herramientas
   (`F`). También las de dividir en la selección (`Shift+S`), insertar o editar
-  marcador (`Shift+M`) y crear región (`Shift+R`). Esas funciones siguen en la lista de acciones.
+  marcador (`Shift+M`) y crear región (`Shift+R`),
+  la mezcladora (`Ctrl+M`, ahora en `Ctrl+=`), seleccionar los clips del grupo
+  (`Ctrl+G`), la envolvente de paneo (`P`) y reproducir o pausar (`Enter`). Esas funciones siguen en la lista de acciones.
 
 ## Desinstalación
 
