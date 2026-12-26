@@ -2,7 +2,7 @@
 import zipfile
 from pathlib import Path
 
-VERSION = "1.1"
+VERSION = "1.2"
 AQUI = Path(__file__).resolve().parent
 salida = AQUI / "dist" / f"Atajos-REAPER-estilo-Pro-Tools-{VERSION}.zip"
 salida.parent.mkdir(exist_ok=True)

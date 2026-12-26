@@ -26,6 +26,8 @@ No necesita SWS ni ReaPack.
 | `Ctrl+M` | Mutear los clips |
 | `Ctrl+G` | Agrupar los clips |
 | `P` / `;` | Pista anterior / siguiente |
+| `Shift+P` / `Shift+;` | Sumar la pista de arriba / abajo a la selección |
+| `Shift+↑` / `Shift+↓` | Lo mismo con las flechas; también con `Ctrl+Shift` |
 | `Enter` | Volver al inicio |
 | `Ctrl+=` | Mostrar u ocultar la mezcladora |
 | `Shift+S` | Solo X-OR de las pistas seleccionadas: cancela el solo anterior |
@@ -55,7 +57,9 @@ En Mac, `Alt` es Option y `Ctrl` es Cmd.
   (`F`). También las de dividir en la selección (`Shift+S`), insertar o editar
   marcador (`Shift+M`) y crear región (`Shift+R`),
   la mezcladora (`Ctrl+M`, ahora en `Ctrl+=`), seleccionar los clips del grupo
-  (`Ctrl+G`), la envolvente de paneo (`P`) y reproducir o pausar (`Enter`). Esas funciones siguen en la lista de acciones.
+  (`Ctrl+G`), la envolvente de paneo (`P`), reproducir o pausar (`Enter`), y el zoom de
+  las formas de onda (`Shift+↑/↓`) y vertical (`Ctrl+Shift+↑/↓`, que sigue en
+  `Page Up/Down`). Esas funciones siguen en la lista de acciones.
 
 ## Desinstalación
 

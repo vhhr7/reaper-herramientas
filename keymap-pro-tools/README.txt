@@ -1,4 +1,4 @@
-PRO TOOLS-STYLE SHORTCUTS FOR REAPER 1.1
+PRO TOOLS-STYLE SHORTCUTS FOR REAPER 1.2
 https://datawava.com/en/tools/reaper-shortcuts/
 
 INSTALL
@@ -19,6 +19,8 @@ Tab / Shift+Tab    Next / previous transient
 Ctrl+D             Duplicate items (Ctrl is Cmd on Mac)
 Ctrl+M / Ctrl+G    Mute / group items
 P / ;              Previous / next track
+Shift+P / Shift+;  Add the track above / below to the selection
+Shift+arrows       Same; Ctrl+Shift+arrows also works
 Enter              Go to start
 Ctrl+=             Show or hide the mixer
 Shift+S            X-OR solo: cancels the previous solo

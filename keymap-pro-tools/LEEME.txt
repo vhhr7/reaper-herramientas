@@ -1,4 +1,4 @@
-ATAJOS PARA REAPER AL ESTILO DE PRO TOOLS 1.1
+ATAJOS PARA REAPER AL ESTILO DE PRO TOOLS 1.2
 https://datawava.com/herramientas/atajos-reaper/
 
 INSTALACIÓN
@@ -19,6 +19,8 @@ Tab / Shift+Tab    Transitorio siguiente / anterior
 Ctrl+D             Duplicar clips (Ctrl es Cmd en Mac)
 Ctrl+M / Ctrl+G    Mutear / agrupar clips
 P / ;              Pista anterior / siguiente
+Shift+P / Shift+;  Sumar la pista de arriba / abajo a la selección
+Shift+flechas      Lo mismo; también con Ctrl+Shift+flechas
 Enter              Volver al inicio
 Ctrl+=             Mostrar u ocultar la mezcladora
 Shift+S            Solo X-OR: cancela el solo anterior
